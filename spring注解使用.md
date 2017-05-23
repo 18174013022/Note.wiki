@@ -5,3 +5,5 @@
 1.  @Controller 负责处理由DispatcherServlet 分发的请求
 1.  @Service注解，将自动注册到Spring容器    （在service层使用）
 1.  @component是一个通用的注解，可以用于任何bean
+1.  @SessionAttributes("name")保存信息，相当于session，在类上使用，向jsp页面和controller类里面传值，model.addAttribute("name", username);相当于session.setAttribute("name",value);
+1.  @ModelAttribute("name")和@SessionAttributes("name")配合使用，在方法里接收值，相当于session.getAttribute("key");
