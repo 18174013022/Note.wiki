@@ -8,6 +8,6 @@
     @Autowired：自动注入的注解。（@Autowired标注可以放在成员变量上，也可以放在成员变量的set方法上）。 @Autowired将已经实例化的对象赋值给成员变量。加上@Autowired注解，就不用在设置set方法了。 <br>
     @Autowired注解和@Repository   @Service    @component注解存在对应关系。@Repository注解后面定义value的值等于@Autowired注解下成员变量。@Qualifier（“ ”）可以指定@Autowired装配的名称 <br>
     @Resource(name=" "):与@Autowired都可以用来装配bean. 都可以写在字段上,或写在setter方法上。名称可以通过name属性进行指定。当找不到与名称匹配的bean时按照类型进行装配。 <br>
-1.  @RequestMapping("/commodity")。对于/commodity的请求，通过注解标签下面的方法进行响应。在controller类方法上面使用。是一个用来处理请求地址映射的注解
+1.  @RequestMapping("/commodity")。对于/commodity的请求，通过注解标签下面的方法进行响应。在controller类方法上面使用。是一个用来处理请求地址映射的注解。value属性和method属性：@RequestMapping(value="/commodity",method="RequestMethod.GET")。
 1.  @SessionAttributes("name")保存信息，相当于session，在类上使用，向jsp页面和controller类里面传值，在方法里面定义Model model, model.addAttribute("name", username);相当于session.setAttribute("name",value);
 1.  @ModelAttribute("name") 和@SessionAttributes("name")配合使用，在方法里定义，接收值，相当于session.getAttribute("key");
