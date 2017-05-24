@@ -1,5 +1,5 @@
 1.  实列化类<br>
-    @Repository(name = "对象")：实例化（本类）的注解。value是对象的值。在扫描包时，遇到这个注解的类，spring 就帮忙实例化。（它通常用于注解数据访问层 (DAO 层 )。<br>
+    @Repository(value = "对象")：实例化（本类）的注解。value是对象的值。在扫描包时，遇到这个注解的类，spring 就帮忙实例化。（它通常用于注解数据访问层 (DAO 层 )。<br>
     @Service("对象")注解，将自动注册到Spring容器    （在service业务逻辑层使用）<br>
     @component("对象")是一个通用的注解，可以用于任何bean  <br>
     @Controller：用于标注控制层组件（是一个控制器类）  （在springMVC中使用） 在controller类上面使用。 @Controller 负责处理由DispatcherServlet 分发的请求  <br>
