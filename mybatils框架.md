@@ -3,4 +3,5 @@ Mybatis实现了对Dao层的封装，隔离了SQL语句，便于管理，避免�
 MyBatis支持普通SQL查询，存储过程和高级映射的优秀持久层框架。MyBatis 消除了几乎所有的JDBC代码和参数的手工设置以及结果集的检索。<br>
 每个MyBatis应用程序主要都是使用SqlSessionFactory实例的，一个SqlSessionFactory实例可以通过SqlSessionFactoryBuilder获得。<br>
 MyBatis使用简单的XML或注解用于配置和原始映射，将接口和Java的POJOs（Plan Old Java Objects，普通的Java对象）映射成数据库中的记录.<br>
-http://www.cnblogs.com/SKILL0825/p/6041976.html
+http://www.cnblogs.com/SKILL0825/p/6041976.html<br>
+http://www.cnblogs.com/youyefly/p/5685509.html
