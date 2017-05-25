@@ -1,0 +1,3 @@
+iBATIS一词来源于“internet”和“abatis”的组合，是一个基于Java的持久层框架。<br>
+MyBatis支持普通SQL查询，存储过程和高级映射的优秀持久层框架。MyBatis 消除了几乎所有的JDBC代码和参数的手工设置以及结果集的检索。<br>
+每个MyBatis应用程序主要都是使用SqlSessionFactory实例的，一个SqlSessionFactory实例可以通过SqlSessionFactoryBuilder获得。<br>
