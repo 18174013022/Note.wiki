@@ -5,5 +5,9 @@
    public String updateSupplier(@RequestParam("supplierID",required=false) String supplierid）<br>
    value属性：public String updateSupplier(@RequestParam(value="supplierID",required=false) String supplierid）<br>
    public String updateSupplier(@RequestParam String supplierID,String supplierName,HttpServletRequest request)<br>
-   默认写法：public String updateSupplier(String supplierID,String supplierName,HttpServletRequest request)
- 
+   默认写法：public String updateSupplier(String supplierID,String supplierName,HttpServletRequest request)<br>
+1. @Param  ： 是mybatils注解   <br>
+   public List<Map> findUserName(@Param("aaaa") String username, @Param("bbbb") String password) throws Exception; <br>
+   在方法参数的前面写上@Param("参数名"),表示给参数命名,名称就是括号中的内容  <br>
+   给入参 String username 命名为aaaa,然后sql语句....where  s_name= #{aaaa} 中就可以根据得到参数值了 <br>
+  
