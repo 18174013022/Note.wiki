@@ -14,4 +14,5 @@ mybatils执行过程？<br>
 1.     service层调用dao层方法 <br>
 1.     返回controller类 <br>
 http://www.cnblogs.com/SKILL0825/p/6041976.html<br>
+http://elim.iteye.com/blog/1843309<br>
 http://www.cnblogs.com/wangmingshun/p/5674633.html
