@@ -15,4 +15,5 @@ mybatils执行过程？<br>
 1.     返回controller类 <br>
 http://www.cnblogs.com/SKILL0825/p/6041976.html<br>
 http://elim.iteye.com/blog/1843309<br>
+http://blog.csdn.net/paincupid/article/details/48754347<br>
 http://www.cnblogs.com/wangmingshun/p/5674633.html
