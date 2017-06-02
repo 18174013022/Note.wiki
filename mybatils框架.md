@@ -16,4 +16,5 @@ mybatils执行过程？<br>
 http://www.imooc.com/article/4833<br>
 http://elim.iteye.com/blog/1843309<br>
 http://blog.csdn.net/paincupid/article/details/48754347<br>
+http://www.mybatis.org/mybatis-3/zh/sqlmap-xml.html#<br>
 http://www.cnblogs.com/wangmingshun/p/5674633.html
