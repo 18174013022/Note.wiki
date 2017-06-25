@@ -5,14 +5,14 @@ MyBatis使用简单的XML或注解用于配置和原始映射，将接口和Java
 mybatils是以sqlsession实例为中心，一个sqlsession实例是以sqlsessionbuilder来创造，可以使用xml配置文件来生成sqlsession实例。<br>
 sqlsession作用？ 向sql语句传入参数   执行sql语句   获取执行sql语句的结果   事务的控制<br>
 如何得到sqlsession？通过配置文件获取数据库连接相关信息，通过配置信息构建sqlsessionfactory。通过sqlsessionfactory打开数据库会话<br>
-mybatils执行过程？<br>
-1.     spring.xml（spring和mybalits的全局配置文件，wapper.xml。JDBC数据库连接配置文件，扫描包，试图解析器）<br>
-1.     连接数据库 <br>
-1.     DAO接口所在是包名，spring会自动查找其下的类，包下的类使用@ManpperScan注解。<br>
-1.     spring和mybatils整合，创建会话工厂，映射到mapper.xml   执行sql语句 <br>
-1.     返回结果集类型 <br>
-1.     service层调用dao层方法 <br>
-1.     返回controller类 <br>
+mybatils执行过程？？？？？？？？？？？？？？？？？？？？<br>
+spring.xml（spring和mybalits的全局配置文件，mapper.xml。JDBC数据库连接配置文件，扫描包，试图解析器）<br>
+连接数据库 <br>
+DAO接口所在是包名，spring会自动查找其下的类，包下的类使用@ManpperScan注解。<br>
+spring和mybatils整合，创建会话工厂，映射到mapper.xml   执行sql语句 <br>
+返回结果集类型 <br>
+service层调用dao层方法 <br>
+返回controller类 <br>
 http://www.imooc.com/article/4833<br>
 http://elim.iteye.com/blog/1843309<br>
 http://blog.csdn.net/paincupid/article/details/48754347<br>
