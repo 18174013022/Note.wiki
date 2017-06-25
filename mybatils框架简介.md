@@ -14,7 +14,6 @@ spring和mybatils整合，创建会话工厂，映射到mapper.xml   执行sql�
 service层调用dao层方法 <br>
 返回controller类 <br>
 http://www.imooc.com/article/4833<br>
-http://elim.iteye.com/blog/1843309<br>
 http://blog.csdn.net/paincupid/article/details/48754347<br>
 http://www.mybatis.org/mybatis-3/zh/sqlmap-xml.html#<br>
 http://www.cnblogs.com/wangmingshun/p/5674633.html
