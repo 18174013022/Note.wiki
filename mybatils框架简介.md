@@ -13,6 +13,7 @@ spring和mybatils整合，创建会话工厂，映射到mapper.xml   执行sql�
 返回结果集类型 <br>
 service层调用dao层方法 <br>
 返回controller类 <br>
+9.mybatis，sql文件里面，需要用到传入的参数。如果传入的是实体类。sql里面写的需要出参数，会调用对象对应属性的get方法获取对应的值。传入的参数要和实体类属性保持一致。<br>
 http://www.imooc.com/article/4833<br>
 http://blog.csdn.net/paincupid/article/details/48754347<br>
 http://www.cnblogs.com/wangmingshun/p/5674633.html
