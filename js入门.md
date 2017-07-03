@@ -18,5 +18,12 @@ else<br>
 str：str：在消息对话框中要显示的文本。返回值: Boolean值<br>
 11.prompt弹出消息对话框,通常用于询问一些需要与用户交互的信息。弹出消息对话框（包含一个确定按钮、取消按钮与一个文本输入框）。语法：prompt(str1, str2);  <br>
 12.打开窗口：语法：window.open([URL], [窗口名称], [参数字符串])<br>
-13.关闭窗口：window.close();  <窗口对象>.close(); 在打开新窗口的同时，关闭该窗口，看不到被打开的窗口。
+13.关闭窗口：window.close();  <窗口对象>.close(); 在打开新窗口的同时，关闭该窗口，看不到被打开的窗口。<br>
+14.通过ID获取元素: 语法: document.getElementById(“id”)。ID的值是唯一的。<br>
+15.innerHTML 属性用于获取或替换 HTML 元素的内容。语法：Object.innerHTML<br>
+16.HTML DOM 允许 JavaScript 改变 HTML 元素的样式。  语法：Object.style.property=new style;  Object.style.color=“red”;<br>
+17.display属性：网页中经常会看到显示和隐藏的效果，可通过display属性来设置。语法：Object.style.display = value（none  block）<br>
+18.className 属性：object.className = classname 作用：获取元素的class 属性，为网页内的某个元素指定一个css样式来更改该元素的外观
+
+
 
