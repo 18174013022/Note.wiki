@@ -1,7 +1,7 @@
 1.什么是DOM？<br>
 文档对象模型DOM（Document Object Model）定义访问和处理HTML文档的标准方法。DOM 将HTML文档呈现为带有元素、属性和文本的树结构（节点树）。HTML文档可以说由节点构成的集合。<br>
 2.DOM节点有？<br>
-元素节点：<html>、<body>、<p>等都是元素节点，即标签。文本节点:向用户展示的内容，如<li>...</li>中的JavaScript、DOM、CSS等文本。属性节点:元素属性，如<a>标签的链接属性href="http://www.imooc.com"。<br>
+元素节点：html、body、p等都是元素节点，即标签。文本节点:向用户展示的内容，如li.../li中的JavaScript、DOM、CSS等文本。属性节点:元素属性，如<a>标签的链接属性href="http://www.imooc.com"。<br>
 3.getElementsByName()方法:返回带有指定名称的节点对象的集合。语法：document.getElementsByName(name)。与getElementById() 方法不同的是，通过元素的 name 属性查询元素，而不是通过 id 属性。因为文档中的 name 属性可能不唯一，所有 getElementsByName() 方法返回的是元素的数组，而不是一个元素。<br>
 4.getElementsByTagName()方法:返回带有指定标签名的节点对象的集合。返回元素的顺序是它们在文档中的顺序。 <br>
 语法:document.getElementsByTagName(Tagname)。Tagname是标签的名称，如p、a、img等标签名。<br>
