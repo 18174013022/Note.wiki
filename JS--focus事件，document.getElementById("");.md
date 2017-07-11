@@ -7,7 +7,7 @@
 }<br>
 document:文档对象。。。Element:元素。。。document.ElementgetById(" ")：获取元素。。 .value:元素里面value的值<br>
 document.ElementgetById(" ")取出元素，value 的值赋值给ID，如果value等于 25，ID等于25，ID是一个字符串。如果ID没有值，则提示请输入id 的值，因为ID是字符串，不能触发focus()事件，一定是 “元素” 才能触发focus()事件，所以，还要document.ElementgetById(" ")重新取出元素（输入框）触发 focus() 事件。<br>
-=========================================================================================<br>
+======================================================<br>
 3.var Id =  document.getElementById("Id");<br>
    if (Id.value == "") {	<br>
        alert("请输入id");<br>
