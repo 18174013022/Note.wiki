@@ -19,4 +19,17 @@ jQuery是一个快速，简洁的javaScript库，使用户能更方便地处理H
 jQuery还有一个比较大的优势是，它的文档说明很全，而且各种应用也说得很详细，同时还有许多成熟的插件可供选择。<br>
 jQuery能够使用户的html页保持代码和html内容分离，也就是说，不用再在html里面插入一堆js来调用命令了，只需定义id即可。<br>
 8.jQuery缺点？<br>
-不能向后兼容。 插件兼容性   多个插件冲突。 jQuery的稳定性。  对动画和特效的支持差。
+不能向后兼容。 插件兼容性   多个插件冲突。 jQuery的稳定性。  对动画和特效的支持差。<br>
+9.jQuery流行程度？<br>
+jquery非常流行，已经都快变成js事实上的工具库，有很多的前台框架也是基于jquery<br>
+10.jQuery的未来？<br>
+jQuery 3.0 最终版发布了。jQuery 3.0将是jQuery的未来。但如果你需要IE6-8支持，您可以继续使用最新版本1.12。<br>
+11.jQuery的历史？<br>
+2006年1月John Resig等人创建了jQuery；8月，jQuery的第一个稳定版本，并且已经支持CSS选择符、事件处理和AJAX交互。<br>
+2007年7月，jQuery 1.1.3版发布，这次小版本的变化包含了对jQuery选择符引擎执行速度的显著提升<br>
+2008年5月，jQuery 1.2.6版发布，这版主要是将Brandon Aaron开发的流行的Dimensions插件的功能移植到了核心库中<br>
+2009年1月，jQuery 1.3版发布，它使用了全新的选择符引擎Sizzle，在各个浏览器下全面超越其他同类型JavaScript框架的查询速度，程序库的性能也因此有了极大提升。<br>
+2010年1月，也是jQuery的四周年生日，jQuery 1.4版发布，<br>
+2010年2月，jQuery 1.4.2版发布，它新增了有关事件委托的两个方法：delegate()和undelegate()。delegate()用于替代1.3.2中的live()方法。<br>
+2011年1月，jQuery 1.5版发布。<br>
+2011年11月，jQuery 1.7版发布。
