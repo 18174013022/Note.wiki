@@ -1,5 +1,7 @@
 1.什么是jQuery？<br>
 jQuery是一个快速、简洁的JavaScript框架，它支持JS的常规操作以及一些扩展，比如图形等，对JSON格式也能很好的解析，ajax也做了封装，语法也比较简单。很强大。<br>
+jQuery是轻量级的JavaScript库。<br>
+jQuery核心是JavaScript。它不仅兼容了css3,还兼容各种浏览器。<br>
 2.jQuery出现的背景？<br>
 Query 查询的意思, jQuery就是用javascript更加方便的查询和控制页面控件。<br>
 3.为什么会出现jQuery？<br>
@@ -18,6 +20,7 @@ jQuery是继prototype之後又一个优秀的Javascrīpt框架。其宗旨是—
 jQuery是一个快速，简洁的javaScript库，使用户能更方便地处理HTML documents、events、实现动画效果，并且方便地为网站提供AJAX交互。<br>
 jQuery还有一个比较大的优势是，它的文档说明很全，而且各种应用也说得很详细，同时还有许多成熟的插件可供选择。<br>
 jQuery能够使用户的html页保持代码和html内容分离，也就是说，不用再在html里面插入一堆js来调用命令了，只需定义id即可。<br>
+容易上手。 强大的选择器。解决浏览器兼容。完善事件机制。出色的Ajxa封装。丰富的UI <br>
 8.jQuery缺点？<br>
 不能向后兼容。 插件兼容性   多个插件冲突。 jQuery的稳定性。  对动画和特效的支持差。<br>
 9.jQuery流行程度？<br>
