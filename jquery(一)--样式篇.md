@@ -20,4 +20,34 @@ var $div = $('div') //jQuery对象          var div = $div.get(0) //通过get方
 后代选择器包含子选择器的选择的内容<br>
 一般兄弟选择器包含相邻兄弟选择的内容<br>
 相邻兄弟选择器和一般兄弟选择器所选择到的元素，必须在同一个父元素下<br>
-12.基本筛选选择器:
+12.基本筛选选择器::eq(), :lt(), :gt(), :even, :odd 用来筛选他们前面的匹配表达式的集合元素，根据之前匹配的元素在进一步筛选，注意jQuery合集都是从0开始索引<br>
+13.内容筛选选择器：<br>
+$(".div:contains(':文本元素')"):选择所有包含指定文本的元素。<br>
+$(".div:hsa(span)"):选择元素中至少包含指定选择器的元素。<br>
+$("a:parent")：选择所有含有子元素或者文本元素<br>
+$("a:empty")：选择所有没有子元素的元素（包含文本节点）。<br>
+14.可见性筛选选择器：元素有显示状态与隐藏状态，jQuery根据元素的状态扩展了可见性筛选选择器  :visible 与  :hidden<br>
+$(":visible"):选择所有显示的元素     show$("#div1:visible")<br>
+$(":hidden"):选择所有隐藏的元素<br>
+15.属性筛选选择器：可以基于属性来定位一个元素。可以只指定该元素的某个属性，这样所有使用该属性而不管它的值，这个元素都将被定位，<br>
+16.表单元素选择器：<br>
+$(":input"):选择所有input, textarea, select 和 button 元素<br>
+$("input：text"):匹配所有文本框<br>
+$("input：password"):匹配所有密码框<br>
+$("input：radio"):匹配所有单选框<br>
+$("input：CheckBox"):匹配所有复选框<br>
+$("input：submit"):匹配所有提交按钮<br>
+$("input：image"):匹配所有图像域<br>
+17.表单对象属性筛选选择器：<br>
+$('input:enabled')：选取可用的表单元素<br>
+$('input:disabled')：选取不可用的表单元素<br>
+$('input:checked')：选取被选中的<input>元素<br>
+$('option:selected'):选取被选中的<option>元素
+
+
+
+
+
+
+
+
