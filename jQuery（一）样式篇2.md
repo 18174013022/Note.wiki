@@ -6,7 +6,9 @@ removeAttr()删除方法 (属性)：.removeAttr( 'value' ) : 为匹配的元素�
 2.jQuery的属性与样式之html()及.text()：<br>
 读取、修改元素的html结构或者元素的文本内容是常见的DOM操作。<br>
 .html()方法 ：.html()是整个html文档结构<br>
+$(".left div:first").html('整个div的子节点都被替换了');  通过.html()方法替换html结构
 .text()方法 ：.text()是文本内容的合集<br>
+$(".left a:first").text('替换第一个a元素的内容'); 通过.text()方法替换文本内容<br>
 3.jQuery的属性与样式之.val() : <br>
 $("p").text( $("#single").val());  单个select，返回第一个 <br>
 $("input[type='text']").val('修改表单的字段');   选择一个表单，修改value的值 <br>
