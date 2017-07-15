@@ -64,7 +64,7 @@ $("input：submit"):匹配所有input元素中的提交的按钮,修改背景颜
 $("input：image"):匹配所有input元素中的图像类型的元素<br>
 $('input:button') ： 匹配所有input元素中类型为按钮的元素<br>
 $('input:file') ： 匹配所有input元素中类型为file的元素<br>
-17.jQuery选择器之表单对象属性筛选选择器：<br>
+18.jQuery选择器之表单对象属性筛选选择器：<br>
 $('input:enabled')：查找所有input所有可用的（未被禁用的元素）input元素<br>
 $('input:disabled')：查找所有input所有不可用的（被禁用的元素）input元素<br>
 $('input:checked')：移除input的checked属性<br>
