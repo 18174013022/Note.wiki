@@ -35,9 +35,9 @@ $(".left").append($(this).clone(true).css('color', 'blue')) : 克隆节点,克�
 $(".right>div:first p:eq(1)").replaceWith('《a style="color:red">replaceWith替换内容《/a>') 找到第二p元素，并且替换它的文本<br>
 $('a style="color:red">replaceAll替换第六段的内容/a>').replaceAll(".right>div:last P:last")找到最后一个div，最后一个p元素，并且替换它的文本<br>
 11.DOM包裹wrap()方法：将元素用其他元素包裹起来，也就是给它增加一个父元素，<br>
-<p>p元素</p>    $('p').wrap('《div>/div>')    给p元素增加一个div<br>
+《p>p元素《/p>    $('p').wrap('《div>《/div>')    给p元素增加一个div<br>
 12.DOM包裹unwrap()方法 : 将匹配元素集合的父级元素删除，保留自身（和兄弟元素，如果存在）在原来的位置。<br>
-<div><p>p元素</p></div> ：$('p').unwarp('《div>《/div>');找到p元素，然后调用unwarp方法，这样只会删除父辈div元素了：结果：《p>p元素《/p><br>
+《div>《p>p元素《/p>《/div> ：$('p').unwarp('《div>《/div>');找到p元素，然后调用unwarp方法，这样只会删除父辈div元素了：结果：《p>p元素《/p><br>
 13.DOM包裹wrapAll()方法:将 “集合中” 的元素用其他元素包裹起来，也就是给他们增加一个父元素<br>
 .wrapAll( wrappingElement )：给集合中匹配的元素增加一个外面包裹HTML结构<br>
 《p>p元素/p> <br>
