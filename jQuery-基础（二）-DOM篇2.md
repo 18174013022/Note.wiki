@@ -20,3 +20,4 @@ $(".item").next(":first").css('border', '1px solid blue')   找到item的向下�
 $(".item").prev(":last").css('border', '1px solid blue')   找到item的向上兄弟元素，筛选最后一个<br>
 8.jQuery遍历之siblings()：查找指定元素集合中每一个元素的同辈元素，此时可以用siblings()方法   (查找上下两个兄弟)<br>
 $('.item-2').siblings()   找到 item-2 的两个兄弟节点。
+9.
