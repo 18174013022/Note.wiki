@@ -23,7 +23,12 @@ handlerOut(eventObject)：当鼠标指针离开元素时触发执行的事件函
 11.jQuery表单事件之select事件：当 textarea 或文本类型的 input 元素中的文本被选择时，会发生 select 事件。<br>
 select事件只能用于<input>元素与<textarea>元素<br>
 语法 ：$("input").select();<br>
-12.jQuery表单事件之submit事件:
+12.jQuery表单事件之submit事件:$("#formid").submit(function() {  //this指向 from元素  });<br>
+13.jQuery键盘事件之keydown()与keyup()事件:键盘按下与松手<br>
+14.jQuery键盘事件之keypress()事件:<br>
+只能捕获单个字符，不能捕获组合键<br>
+无法响应系统功能键（如delete，backspace）<br>
+不区分小键盘和主键盘的数字字符
 
 
 
