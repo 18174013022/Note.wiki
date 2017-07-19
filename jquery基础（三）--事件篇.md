@@ -28,7 +28,33 @@ select事件只能用于<input>元素与<textarea>元素<br>
 14.jQuery键盘事件之keypress()事件:<br>
 只能捕获单个字符，不能捕获组合键<br>
 无法响应系统功能键（如delete，backspace）<br>
-不区分小键盘和主键盘的数字字符
+不区分小键盘和主键盘的数字字符<br>
+15.on的多事件绑定：<br>
+多个事件绑定同一个函数 ：$("#elem").on("mouseover mouseout",function(){ });<br>
+16.卸载事件off()方法 : 通过.on()绑定的事件处理程序,通过off() 方法移除该绑定<br>
+绑定2个事件 : $("elem").on("mousedown mouseup",fn)<br>
+删除一个事件 : $("elem").off("mousedown")<br>
+删除所有事件 : $("elem").off()<br>
+17.jQuery事件对象的属性和方法 :<br> 
+event.target代表当前触发事件的元素<br>
+event.type：获取事件的类型<br>
+event.pageX 和 event.pageY：可以确定元素在当前页面的坐标值<br>
+event.preventDefault() 方法：阻止默认行为<br>
+event.stopPropagation() 方法：阻止事件冒泡<br>
+event.which：获取在鼠标单击时，单击的是鼠标的哪个键<br>
+event.currentTarget : 在事件冒泡过程中的当前DOM元素<br>
+this和event.target的区别：js中事件是会冒泡的，所以this是可以变化的，但event.target不会变化，它永远是直接接受事件的目标DOM元素；<br>
+19.jQuery自定义事件之trigger事件<br>
+trigger是什么 ： 简单来讲就是：根据绑定到匹配元素的给定的事件类型执行所有的处理程序和行为<br>
+自定义事件对象，是jQuery模拟原生实现的<br>
+自定义事件可以传递参数<br>
+
+
+
+
+
+
+
 
 
 
