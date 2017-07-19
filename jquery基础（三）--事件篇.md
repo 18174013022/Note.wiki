@@ -19,7 +19,7 @@ handlerOut(eventObject)：当鼠标指针离开元素时触发执行的事件函
 8.jQuery鼠标事件之focusout事件:用户在失去焦点的时候<br>
 9.jQuery表单事件之blur与focus事件：<br>
 10.jQuery表单事件之change事件：<br>
-<input>元素，<textarea>和<select>元素的值都是可以发生改变的，开发者可以通过change事件去监听这些改变的动作<br>
+input元素，<textarea>和select元素的值都是可以发生改变的，开发者可以通过change事件去监听这些改变的动作<br>
 11.jQuery表单事件之select事件：当 textarea 或文本类型的 input 元素中的文本被选择时，会发生 select 事件。<br>
 select事件只能用于<input>元素与<textarea>元素<br>
 语法 ：$("input").select();<br>
