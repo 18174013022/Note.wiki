@@ -1,17 +1,15 @@
 1.jQuery节点创建与属性的处理？<br>
-创建元素节点：$("《div>《/div>")<br>
-创建为本节点：$("《div>我是文本节点《/div>")<br>
 创建为属性节点：$("《div id='test' class='aaron'>我是文本节点《/div>")<br>
-2.DOM内部插入append()与appendTo():向元素的内部添加元素<br>
+2.DOM内部插入append()与appendTo():在被选元素的结尾插入内容<br>
 $(".content").append(《"div class='a'>append方法加元素《/div>") : append()前面是被插入的对象，后面是要在对象内插入的元素内容<br>
 $('《div class="appendTo">通过appendTo方法添加元素《/div>').appendTo($(".content")) : appendTo()前面是要插入的元素内容，而后面是被插入的对象<br>
 .append()和.appendTo()两种方法功能相同，主要的不同是语法,内容和目标的位置不同<br>
-3.DOM外部插入after()与before()：用来插入到集合中每个匹配元素的前面或者后面 <br>
+3.DOM外部插入after()与before()：在被选元素的前面或者后面插入元素 <br>
 $(".test1").before("《p style="color:red">匹配元素之前增加《/p>', '《p style="color:red">多参数《/p>'); 在指定元素前面插入节点<br>
 $(".test1").after('《p style="color:red">匹配元素之后增加《/p>', '《p style="color:red">多参数《/p>');  在指定元素后面插入节点<br>
 after向元素的后边添加html代码，如果元素后面有元素了，那将后面的元素后移，然后将html代码插入<br>
 before向元素的前边添加html代码，如果元素前面有元素了，那将前面的元素前移，然后将html代码插<br>
-4.DOM内部插入prepend()与prependTo() : 向每个匹配的元素内部前置内容(在指定元素的前面增加)<br>
+4.DOM内部插入prepend()与prependTo() : 在被选元素的开头插入内容<br>
 $('.aaron1').prepend('《p>prepend增加的p元素《/p>') ：找到class="aaron1"的div节点，然后通过prepend在内部的首位置添加一个新的p节点
 append与appendTo在元素的结尾插入指定内容，jQuery提供的方法是prepend与prependTo可以在被选元素之前插入，<br>
 .prepend()和.prependTo()实现同样的功能，主要的不同是语法，插入的内容和目标的位置不同<br>
