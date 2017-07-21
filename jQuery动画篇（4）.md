@@ -1,6 +1,5 @@
 1.jQuery中隐藏元素的hide方法：动画隐藏元素。<br>
 元素的隐藏 ： $elem.hide()<br>
-提供参数 ：.hide( options ) ; 当提供hide方法一个参数时，.hide()就会成为一个动画方法。.hide()方法将会匹配元素的宽度，高度，以及不透明度，同时进行动画操作<br>
 快捷参数 ：.hide(3000，function（{  }）;) ：元素会执行3000毫秒的动画后再隐藏<br>
 2.jQuery中显示元素的show方法：让元素从隐藏到显示<br>
 $('elem').hide(3000).show(3000) ： 元素执行3秒的隐藏动画，然后执行3秒的显示动画。<br>
@@ -9,14 +8,14 @@ $('elem').hide(3000).show(3000) ： 元素执行3秒的隐藏动画，然后执�
 如果隐藏的，它会显示出来<br>
 toggle方法就是show与hide的相互切换的一个快捷方法，<br>
 ==============================================================<br>
-4.jQuery中下拉动画slideDown : .slideDown()：用滑动动画显示一个匹配元素<br>
-5.jQuery中上卷动画slideUp : 采用一个上滑动画让元素一直滑到隐藏，<br>
-6.jQuery中上卷下拉切换slideToggle : jQuery提供了一个便捷方法slideToggle用滑动动画显示或隐藏一个匹配元素<br>
-7.jQuery中淡出动画fadeOut ： fadeOut()函数用于隐藏所有匹配的元素，并带有淡出的过渡动画效果。<br>
-8.jQuery中淡入动画fadeIn ： 用于显示所有匹配的元素，并带有淡入的过渡动画效果。<br>
-9.jQuery中淡入效果fadeTo : callback:0-1 之间，改变字体的颜色。<br>
+4.jQuery中下拉动画slideDown : 用于向下滑动元素到显示。<br>
+5.jQuery中上卷动画slideUp : 用上滑动画让元素一直滑到隐藏，<br>
+6.jQuery中上卷下拉切换slideToggle :可以在 slideDown() 与 slideUp() 方法之间进行切换。<br>
+7.jQuery中淡出动画fadeOut ： 用于淡出可见元素。（没有）<br>
+8.jQuery中淡入动画fadeIn ：  用于淡入已隐藏的元素。（出来了）<br>
+9.jQuery中淡入效果fadeTo : callback:0-1 之间，改变深浅。<br>
 10.jQuery中动画animate(上) : animate方法更加灵活了，可以精确的控制样式属性从而执行动画<br>
-11.jQuery中停止动画stop : 动画在执行过程中是允许被暂停的，当一个元素调用.stop()方法，当前正在运行的动画（如果有的话）立即停止<br>
+11.jQuery中停止动画stop : stop() 方法用于停止动画或效果，在它们完成之前。<br>
 12.jQuery中each方法的应用 : 用来处理对象和数组的遍历<br>
 jQuery方法可以很方便的遍历一个数据，不需要考虑这个数据是对象还是数组<br>
 回调函数中传入的两个参数，如果遍历的是数组，第一个参数是索引值，第二个参数是数组的值；如果遍历是对象，第一个参数是属性名，第二个参数是属性值。<br>
