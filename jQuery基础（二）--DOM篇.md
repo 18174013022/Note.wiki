@@ -19,10 +19,10 @@ append与appendTo在元素的结尾插入指定内容，jQuery提供的方法是
 .before()和.insertBefore()实现同样的功能。主要的区别是语法——内容和目标的位置。<br>
 .after()和.insertAfter() 实现同样的功能。主要的不同是语法——特别是（插入）内容和目标的位置。<br>
  $("《.test1").before('p style="color:red">before,在匹配元素之前增加《/p>',《'p style="color:red">多参数《/p>')<br>
-6.DOM节点删除之empty()的基本用法:<br>
+6.DOM节点删除之empty()的基本用法:empty() 方法删除被选元素的子元素。<br>
 《div class="hello">《p>慕课网《/p>《/div> :   通过empty去掉《p> : $('.hello').empty()br>
 清空节点，但是与删除又有点不一样，因为它只移除了指定元素中的所有子节点。它只是清空内部的html代码，但是标记仍然留在DOM中<br>
-7.DOM节点删除之remove()的有参用法和无参用法：remove内部会自动操作事件销毁方法<br>
+7.DOM节点删除之remove()的有参用法和无参用法：remove() 方法删除被选元素及其子元素。<br>
 $(".test1").remove()     删除整个class=test1的div节点<br>
 $("p").remove(":contains('3')")     找到所有p元素中，包含了3的元素<br>
 9.DOM拷贝clone():复制所有匹配的元素集合，包括所有匹配元素、匹配元素的下级元素、文字节点。<br>
