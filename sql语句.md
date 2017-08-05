@@ -7,7 +7,7 @@
 1. select * from 表名 where name = '"+username+"'  and  pass = '"+password+"'；     查询用户名和密码
 1. select * from 表名  where fenlei='"+主食+"' order by price asc;          查询分类信息，按照价格进行排序
 1. select * from 表名 where fenlei='"+cass+"'  and   mingcheng='"+cabb+"'  order by   "+word+"    asc（desc）;               查询分类单个商品名称 
-1. ============================================================== 
+1. ========================================================  
 1. select   count（*） as    num     from  表名;              查询表中所有商品一共有多少条        as是作为    num是别名  在前台接收  （查询一共多少行）
 1. select  count（*）   from  表名   where  name = '姓名';          查询某个人一共有多少条商品
 1. select    列名      from    表名       group by   列名;          按照列名查询分组
