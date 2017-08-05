@@ -2,7 +2,7 @@
 1. 继承是类与类的一种关系。
 1. java中继承是单继承（一个类只有一个父类）
 1. 继承的优点？
-1.        子类拥有父类的属性和方法（private修饰符无效）
+  子类拥有父类的属性和方法（private修饰符无效）
 1. 继承 的语法？
-1.           class   子类   extends  父类
+  class   子类   extends  父类
 1. 在java中   private修饰的属性和方法在继承中不能被调用    默认   public  protected修饰的属性和方法可以被调用
