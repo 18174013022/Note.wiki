@@ -5,6 +5,8 @@ callback(可选，成功或失败的回调函数，参数类型为函数Function
 data: data是请求成功后返回的数据  <br>
 status：打印出：success，如果请求成功后返回的状态值就是success 。如果请求失败返回的状态值是error  <br>
 jqXHR.status ：打印出：200 ，打印出当前请求的Http状态码，例如：200,403,405,505等等。 200表示服务器成功的返回了数据  <br>
+2.load 请求的url，返回不能是json，应该是jsp页面。
+
 
 
 
