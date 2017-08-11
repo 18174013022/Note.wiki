@@ -13,7 +13,7 @@ url：必需。规定将请求发送的哪个 URL。<br>
 function(data):data是返回来查询的数据<br>
 GET - 从指定的资源请求数据<br>
 ================================================<br>
-1.$.post() 方法通过 HTTP POST 请求从服务器上请求数据。<br>
+1.post()方法多用于以POST方式向服务器发送数据。<br>
 语法：$.post(URL,data,callback);<br>
 必需的 URL 参数规定您希望请求的 URL。<br>
 可选的 data 参数规定连同请求发送的数据。<br>
