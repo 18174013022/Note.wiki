@@ -3,5 +3,5 @@
 3.Vue 的目标是通过尽可能简单的 API 实现响应的数据绑定和组合的视图组件。<br>
 4.Vue常用三种选择器的用法和jQuery一样（id选择器   class选择器   元素选择器）<br>
 5.指令（Directives）是带有 v- 前缀的特殊属性<br>
-6.<p v-if="seen">现在你看到我了</p> ： v-if 指令将根据表达式 seen 的值的真假来插入/移除 <p> 元素。<br>
-7.<a v-on:click="doSomething"> ：在这里参数是监听的事件名。我们也会更详细地讨论事件处理。
+6.p v-if="seen">现在你看到我了</p> ： v-if 指令将根据表达式 seen 的值的真假来插入/移除 <p> 元素。<br>
+7.a v-on:click="doSomething"> ：在这里参数是监听的事件名。我们也会更详细地讨论事件处理。
