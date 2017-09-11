@@ -6,9 +6,9 @@ list就是一种集合对象，将所有对象集中到一起储存。list里面
 ArrayList():代表长度可以改变的数组，可以对元素进行随机访问，向ArrayList中插入与删除元素的速度慢，<br>
 LinkedList():在实现中采用链表数据结构，插入和删除速度快，访问速度快<br>
 4.如何定义list？<br>          
-ArrayList list=new ArrayList（;<br>
+ArrayList list=new ArrayList();<br>
 5.如何向list里存放值？<br>   
-list.add（i);<br>
+list.add(i);<br>
 6.如何获取list的长度？<br>
 list.size();<br>
 7.如何遍历集合list？ <br>
