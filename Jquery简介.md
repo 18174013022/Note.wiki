@@ -12,8 +12,6 @@ jquery封装了大量的方法，使用起来相当方便，且扩展容易，�
 jquery主要是用来简化javascript的各种操作以及解决各种浏览器之间的兼容性。用jquery能办到的用javascript都能办到。<br>
 5.jQuery规则？<br>
 使用单引号  缓存变量  使用驼峰式命名<br>
-6.jQuery依赖条件？<br>
-
 7.jQuery优点？<br>
 jQuery是继prototype之後又一个优秀的Javascrīpt框架。其宗旨是——WRITE LESS,DO MORE，写更少的代码，做更多的事情。<br>
 它是轻量级的js库(压缩後只有21k) ，这是其它的js库所不及的，它兼容CSS3，还兼容各种浏览器<br>
