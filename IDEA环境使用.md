@@ -22,17 +22,22 @@
 * =============================================================
 * 快捷键使用
 * Ctrl+Space：完成类、方法、变量名称的自动输入
-* Ctrl+N （ Ctrl+Shift+N ）：跳转到指定的 java 文件（其它文件）
+* Ctrl+N 查找类 
+* Ctrl+Shift+N 查找文件 
 * Ctrl+/ ：注释
 * Shift+F2 ：跳转到下 / 上一个错误语句处
 * Shift+F6 ：提供对方法、变量的重命名
 * Ctrl+Alt+I ：将选中的代码进行自动缩进编排
 * Ctrl+Alt+O ：优化 import
-* Ctrl+G ：跳转到指定行 、 Ctrl+F4 ：关闭当前编辑页面、 Ctrl+F ：搜索
-* Ctrl+D ：行复制 , 或选定字符串复制
+* Ctrl+G ：跳转到指定行 
+* Ctrl+F4 ：关闭当前编辑页面、
+* Ctrl+F ：搜索
+* Ctrl+X ： 删除行 
+* Ctrl+D ： 复制行 
 * Ctrl+Shift+/ ： 来进行多行语句的注释（即使用多行注释符号 "/* ... */" ）
 * Ctrl+Alt+L ：格式化代码
 * Alt+Delete ： 安全删除
+* Alt+Enter ： 导入包
 * psvm 也就是public static void main的首字母。
 * 如何像写一个System.out.println();就是sout。
 * =============================================================
