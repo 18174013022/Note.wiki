@@ -20,3 +20,17 @@
 * Stop 'xxx' (Ctrl + F2)：连续按两下，关闭程序。
 * View Breakpoints (Ctrl + Shift + F8)：查看所有断点，
 * Mute Breakpoints：哑的断点，选择这个后，所有断点变为灰色，断点失效，按F9则可以直接运行完程序。再次点击，断点变为红色，有效。
+* ==============================================================
+* 快捷键使用
+* Ctrl+Space：完成类、方法、变量名称的自动输入
+* Ctrl+N （ Ctrl+Shift+N ）：跳转到指定的 java 文件（其它文件）
+* Ctrl+/ ：注释
+* Shift+F2 ：跳转到下 / 上一个错误语句处
+* Shift+F6 ：提供对方法、变量的重命名
+* Ctrl+Alt+I ：将选中的代码进行自动缩进编排
+* Ctrl+Alt+O ：优化 import
+* Ctrl+G ：跳转到指定行 、 Ctrl+F4 ：关闭当前编辑页面、 Ctrl+F ：搜索
+* Ctrl+D ：行复制 , 或选定字符串复制
+* Ctrl+Shift+/ ： 来进行多行语句的注释（即使用多行注释符号 "/* ... */" ）
+* Ctrl+Alt+L ：格式化代码
+* Alt+Delete ： 安全删除
