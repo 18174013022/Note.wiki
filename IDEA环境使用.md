@@ -3,6 +3,7 @@
 * tomcat localhost log日志：运行中的日志，它主要记录运行的一些信息，尤其是一些异常错误日志信息 。
 * tomcat catalina log日志：访问日志信息，它记录访问的时间，IP，访问的资 料等相关信息。
 * reimport all maven project：重新导入所有的Maven项目。
+* Build project：是对整个工程进行彻底的重新编译，而不管是否已经编译过。
 * 以Debug模式启动服务，左边的一个按钮则是以Run模式启动。在开发中，一般会直接启动Debug模式，方便随时调试代码。
 * Debug窗口：访问请求到达第一个断点后，会自动激活Debug窗口。
 * Variables：在变量区可以查看方法内的变量值。
