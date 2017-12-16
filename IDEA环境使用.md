@@ -1,5 +1,3 @@
-* psvm 也就是public static void main的首字母。
-* 如何像写一个System.out.println();就是sout。
 * tomcat localhost log日志：运行中的日志，它主要记录运行的一些信息，尤其是一些异常错误日志信息 。
 * tomcat catalina log日志：访问日志信息，它记录访问的时间，IP，访问的资 料等相关信息。
 * reimport all maven project：重新导入所有的Maven项目。
@@ -35,3 +33,12 @@
 * Ctrl+Shift+/ ： 来进行多行语句的注释（即使用多行注释符号 "/* ... */" ）
 * Ctrl+Alt+L ：格式化代码
 * Alt+Delete ： 安全删除
+* psvm 也就是public static void main的首字母。
+* 如何像写一个System.out.println();就是sout。
+* =============================================================
+* proiect窗口存放当前工程
+* web窗口存放当前工程的web信息（js  css  jsp  web.xml）
+* favorites存放常用的文件
+* database连接数据库，查看数据表信息。
+* maven project：maven生命周期管理，maven工程的依赖管理。
+* =============================================================
