@@ -15,7 +15,7 @@
 1. select DATE_FORMAT(time,'%y-%m-%d'),count(*)  from merchandise GROUP BY  DATE_FORMAT(time,'%y-%m-%d');   把时间日期格式改为   日期格式。
 1. ======================================================= 
 1. select * from 表名  where class=‘软件一班’  and name  like ‘小%’；     模糊查询   查询表中软件一班名字以  “小” 开头  的。
-1. like'小%'   搜所 以小开头的        like'%小'    搜索以 ‘小’  字结尾的        like'%小%'    搜索任何位置带小字符串    
+1. like'%小'    搜索以 ‘小’  字结尾的        like'%小%'    搜索任何位置带小字符串    
 1. like'-hery'    搜索以hery字母结尾的所有4个字母名称                   ' [ a-f ]ss'     a到f之间的字符    ass    bss........fss
 1. '老[^1-4]'    排除老1....老4    寻找老5  老六......
 1. =============================================== 
@@ -24,5 +24,5 @@
 1. where后面加not   条件用括号括起来    查询出来的数据是除条件外  数据表中的其他数据。
 1. ================================================= 
 1. 数据表的连接：    select *  from  表1，表2 ；       
-1. select（班级列名），count（*）  from  表1，表2   where   表连接id    group  by  (表列名)；     按照列名分组， 查询每个班级的人数
 1.select category, (select count(1) from commodity where commodity.categoryId = classify.categoryId) as pointnumber from classify;     查询每个分类有几条信息
+1.AND (bankName LIKE #{searchValue} OR giftName like #{searchValue} OR `name` like #{searchValue})  模糊查询任意一个
