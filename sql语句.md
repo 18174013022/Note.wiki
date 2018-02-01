@@ -25,3 +25,4 @@
 1. ================================================= 
 1. 数据表的连接：    select *  from  表1，表2 ；       
 1. select（班级列名），count（*）  from  表1，表2   where   表连接id    group  by  (表列名)；     按照列名分组， 查询每个班级的人数
+1.select category, (select count(1) from commodity where commodity.categoryId = classify.categoryId) as pointnumber from classify;     查询每个分类有几条信息
