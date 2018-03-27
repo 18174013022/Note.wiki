@@ -1,0 +1,1 @@
+jquery的async:false,这个属性 。默认是true：异步，false：同步。
