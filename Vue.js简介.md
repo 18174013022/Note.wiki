@@ -4,5 +4,7 @@
 4.Vue常用三种选择器的用法和jQuery一样（id选择器   class选择器   元素选择器）<br>
 5.new一个vue对象的时候可以设置它的属性，其中最重要的包括3个：data    methods   watch。其中data代表vue对象的数据，methods代表vue对象的方法，watch设置了对象监听的方法。<br>
 6.指令（Directives）是带有 v- 前缀的特殊属性<br>
-7.<p v-if="seen"  现在你看到我了</p ： v-if 指令将根据表达式 seen 的值的真假来插入/移除 p 元素。<br>
-8.<a v-on:click="doSomething" ：在这里参数是监听的事件名。我们也会更详细地讨论事件处理。
+7.使用 v-html 指令用于输出 html 代码。<br>
+8.<p v-if="seen">判断是否展示。see为true时展示，see为false时不展示。<br>
+9.v-else 指令给 v-if 添加一个 "else" 块。v-else-if 在 2.1.0 新增，顾名思义，用作 v-if 的 else-if 块。<br>
+10.循环使用 v-for 指令<br>
