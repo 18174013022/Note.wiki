@@ -7,7 +7,7 @@
 1. select * from 表名 where name = '"+username+"'  and  pass = '"+password+"'；     查询用户名和密码
 1. select * from 表名  where fenlei='"+主食+"' order by price asc;          查询分类信息，按照价格进行排序
 1. select * from 表名 where fenlei='"+cass+"'  and   mingcheng='"+cabb+"'  order by   "+word+"    asc（desc）;               查询分类单个商品名称 
-1.select FROM_UNIXTIME(exchangeTime/1000,'%Y-%m-%d %H:%i:%s') as exchangeTime    毫秒转换成时间日期格式
+1. select FROM_UNIXTIME(exchangeTime/1000,'%Y-%m-%d %H:%i:%s') as exchangeTime    毫秒转换成时间日期格式
 1. ========================================================  
 1. select   count（*） as    num     from  表名;              查询表中所有商品一共有多少条        as是作为    num是别名  在前台接收  （查询一共多少行）
 1. select  count（*）   from  表名   where  name = '姓名';          查询某个人一共有多少条商品
@@ -25,5 +25,5 @@
 1. where后面加not   条件用括号括起来    查询出来的数据是除条件外  数据表中的其他数据。
 1. ================================================= 
 1. 数据表的连接：    select *  from  表1，表2 ；    <br>   
-1.select category, (select count(1) from commodity where commodity.categoryId = classify.categoryId) as pointnumber from classify;     查询每个分类有几条信息 <br>
-1.AND (bankName LIKE #{searchValue} OR giftName like #{searchValue} OR `name` like #{searchValue})  模糊查询任意一个
+1. select category, (select count(1) from commodity where commodity.categoryId = classify.categoryId) as pointnumber from classify;     查询每个分类有几条信息 <br>
+1. AND (bankName LIKE #{searchValue} OR giftName like #{searchValue} OR `name` like #{searchValue})  模糊查询任意一个
